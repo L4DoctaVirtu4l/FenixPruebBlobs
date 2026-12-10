@@ -1,0 +1,119 @@
+{
+  "aromas": [
+    "Lavanda",
+    "Vainilla",
+    "Sándalo",
+    "Canela",
+    "Cítrico",
+    "Coco",
+    "Rosa",
+    "Cedro",
+    "Higo"
+  ],
+  "otra_forma_etiqueta": "Escribí la forma que querés",
+  "titulo_detalles": "Detalles",
+  "otra_forma_aviso": "La confirmamos con vos antes de hacerla.",
+  "boton_enviar": "Enviar pedido por WhatsApp",
+  "titulo_aroma": "Aroma",
+  "notas_ejemplo": "Iniciales, una frase, tamaño, fecha de entrega",
+  "descripcion": "Elegí aroma, color y forma. La vista previa cambia con tu elección y el pedido sale por WhatsApp.",
+  "otro_color_ejemplo": "Ej.: verde agua, bordó",
+  "otro_color_etiqueta": "¿Querés otro color? Escribilo acá (opcional)",
+  "notas_etiqueta": "Notas (opcional)",
+  "nota_vista_previa": "Vista previa orientativa. El resultado final puede variar levemente.",
+  "resumen_otra_forma": "Forma a elección",
+  "cantidad_etiqueta": "Cantidad",
+  "colores": [
+    {
+      "nombre": "Marfil",
+      "hex": "#efe6d6",
+      "inicial": false
+    },
+    {
+      "nombre": "Lila",
+      "hex": "#b9a5d6",
+      "inicial": true
+    },
+    {
+      "nombre": "Terracota",
+      "hex": "#c4623f",
+      "inicial": false
+    },
+    {
+      "nombre": "Oliva",
+      "hex": "#7d8450",
+      "inicial": false
+    },
+    {
+      "nombre": "Rosa té",
+      "hex": "#e0a9a3",
+      "inicial": false
+    },
+    {
+      "nombre": "Grafito",
+      "hex": "#3b3a3a",
+      "inicial": false
+    },
+    {
+      "nombre": "Azul niebla",
+      "hex": "#8fa7b8",
+      "inicial": false
+    },
+    {
+      "nombre": "Mostaza",
+      "hex": "#d6a63a",
+      "inicial": false
+    }
+  ],
+  "whatsapp_inicio": "Hola Fenix Aromatic, quiero pedir una vela personalizada:",
+  "whatsapp_cierre": "¿Me confirmás precio y tiempos? ¡Gracias!",
+  "formas": [
+    {
+      "clave": "cilindro",
+      "nombre": "Caramelera de vidrio ",
+      "visible": true,
+      "inicial": false
+    },
+    {
+      "clave": "cilindro",
+      "nombre": "Vasos tennese ",
+      "visible": true,
+      "inicial": true
+    },
+    {
+      "clave": "cono",
+      "nombre": "Cónica",
+      "visible": true,
+      "inicial": false
+    },
+    {
+      "clave": "esfera",
+      "nombre": "Esfera",
+      "visible": true,
+      "inicial": false
+    },
+    {
+      "clave": "cubo",
+      "nombre": "Cubo",
+      "visible": true,
+      "inicial": false
+    },
+    {
+      "clave": "jar",
+      "nombre": "Vasos imperial ",
+      "visible": true,
+      "inicial": false
+    },
+    {
+      "clave": "otra",
+      "nombre": "Otra forma…",
+      "visible": true,
+      "inicial": false
+    }
+  ],
+  "titulo_forma": "Forma",
+  "aviso_boton": "Se abre WhatsApp con el pedido ya escrito. Nada se envía hasta que lo mandes vos.",
+  "otra_forma_ejemplo": "Ej.: corazón, concha, gato sentado",
+  "titulo": "Personalizar",
+  "titulo_color": "Color"
+}

@@ -1,0 +1,195 @@
+{
+  "titulo": "Catálogo",
+  "descripcion": "Elegí la tuya y consultá disponibilidad por WhatsApp.",
+  "boton_consultar": "Consultar para comprar",
+  "boton_compartir": "Compartir",
+  "productos": [
+    {
+      "visible": true,
+      "ref": "FA-006",
+      "nombre": "Velas aromáticas con flores",
+      "precio": "$ 6.000",
+      "descripcion": "Escribinos por mensaje directo para pedir tu presupuesto según la cantidad de unidades.",
+      "imagen": "/img/06.jpeg",
+      "imagen_alt": "Velas en vasos con una flor de cera color durazno y etiqueta con iniciales"
+    },
+    {
+      "visible": true,
+      "ref": "FA-007",
+      "nombre": "Velas místicas",
+      "precio": "$ 10.000",
+      "descripcion": "Elegí el color de la cinta, los destellos de brillo, la fragancia y el diseño de la etiqueta a tu gusto.",
+      "imagen": "/img/07.jpeg",
+      "imagen_alt": "Velas místicas con luna y estrellas plateadas y moño bordó"
+    },
+    {
+      "visible": true,
+      "ref": "FA-008",
+      "nombre": "Velas con rosa en tono bordó",
+      "precio": "$ 7.500",
+      "descripcion": "Souvenirs de XV años, bodas, comuniones y eventos especiales. ¡Hacé tu reserva con anticipación! 📩👇",
+      "imagen": "/img/08.jpeg",
+      "imagen_alt": "Velas con rosa de cera bordó y moño de cinta sobre el vaso de vidrio"
+    },
+    {
+      "visible": true,
+      "ref": "FA-009",
+      "nombre": "Velas aromáticas con rosa plateado elegantes ",
+      "precio": "$ 7.000",
+      "descripcion": "Elegí el tono de la rosa (rojo, plateado , rosa, azul), la fragancia y el estilo tipográfico a tu gusto.",
+      "imagen": "/img/img_3690.jpeg",
+      "imagen_alt": "Vela con rosa de cera roja en vaso de vidrio, sostenida en la mano"
+    },
+    {
+      "visible": true,
+      "ref": "FA-010",
+      "nombre": "Velas corona de vidrio",
+      "precio": "$ 5.500",
+      "descripcion": "Un detalle lleno de dulzura, magia y elegancia pensado para sorprender a todos tus invitados.  ✨🌸 medidas alto 5cm , lar 7cm y ancho 6m",
+      "imagen": "/img/10.jpeg",
+      "imagen_alt": "Velas rosas en coronas de vidrio con estrellitas, junto a velas con rosa de cera"
+    },
+    {
+      "visible": true,
+      "ref": "FA-011",
+      "nombre": "Difusores",
+      "precio": "$ 7.000",
+      "descripcion": "Un recuerdo distinguido, sutil y duradero que va a llenar de aroma y calidez el hogar de tus invitados. ✨🌿",
+      "imagen": "/img/11.jpeg",
+      "imagen_alt": "Difusores aromáticos con varillas y flores secas en bolsitas de organza"
+    },
+    {
+      "visible": true,
+      "ref": "FA-012",
+      "nombre": "Spray",
+      "precio": "$ 9.000",
+      "descripcion": "Elegí la fragancia (colonia bebé, connnety, lavanda, etc.), el diseño de la etiqueta y el color de la cinta a tu gusto.",
+      "imagen": "/img/68def225-802e-4fed-a00c-04168719fbcc.jpeg",
+      "imagen_alt": "Sprays aromáticos en frascos de vidrio con moño rosa y etiqueta personalizada"
+    },
+    {
+      "visible": true,
+      "ref": "FA-013",
+      "nombre": "Caramelera de vidrio japonesas ",
+      "precio": "$ 9.000",
+      "descripcion": "Escribinos por mensaje directo o consultanos al link de la bio para armar tu presupuesto personalizado según la cantidad. ¡Reservá tus souvenirs con anticipación! 📩👇",
+      "imagen": "/img/img-20260924-wa0024.jpeg",
+      "imagen_alt": "Carameleras de vidrio con tapa y corona de strass, con velas de flores violetas"
+    },
+    {
+      "visible": true,
+      "ref": "FA-014",
+      "nombre": "Caramelera en frasco acanalado con flores violetas",
+      "precio": "$ 9.000",
+      "descripcion": "Un recuerdo moderno, delicado y super sofisticado para sorprender a tus invitados. ✨💜",
+      "imagen": "/img/14.jpeg",
+      "imagen_alt": "Velas en frascos de vidrio acanalado con flores violetas y moño lila"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas pecera ",
+      "precio": "$6.500",
+      "imagen": "/img/beb19b3c-84cc-46fa-8a64-dc2c0f026c1f.png",
+      "descripcion": "Hermosos velas pecera con rosas rojas colór a elección "
+    },
+    {
+      "visible": true,
+      "nombre": "Velas dinosaurios ",
+      "precio": "7.000",
+      "descripcion": "Velas souvenirs dinosaurios ",
+      "imagen": "/img/6d69373a-c9dd-4ea9-a4c6-68ab74c6b3c2.png"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas de mariposas ",
+      "precio": "7.000",
+      "descripcion": "Velas souvenirs personalizados  mariposa medida alto 8.3 cm largo 8cm y ancho 7.9 cm",
+      "imagen_alt": "Velas mariposas ",
+      "ref": "Color a elección ",
+      "imagen": "/img/img_3892.jpeg"
+    },
+    {
+      "visible": true,
+      "imagen": "/img/img_3393.jpeg",
+      "nombre": "Velas virgen ",
+      "precio": "7.000",
+      "descripcion": "Velas virgen para comunión bautismo y más "
+    },
+    {
+      "visible": true,
+      "imagen": "/img/b63e63e0-e9df-491a-a092-59010e519951.jpeg",
+      "nombre": "Souvenirs  Ángel ",
+      "precio": "$7.000",
+      "descripcion": "Velas Ángel personalizado "
+    },
+    {
+      "visible": true,
+      "imagen": "/img/2a463851-d883-4373-a5e3-698ef51ba69b.jpeg",
+      "nombre": "Angel para comunión ",
+      "precio": "$7.000",
+      "descripcion": "Velas con diseños de ángel  podes elegir modelos , color.fragancia a elección "
+    },
+    {
+      "visible": true,
+      "nombre": "Velas Busquet",
+      "precio": "Velas busquet personalidos",
+      "imagen": "/img/img_1383.jpeg",
+      "descripcion": "Estás buscando algo especial ideal para souvenirs o regalo "
+    },
+    {
+      "visible": true,
+      "nombre": "Velas centro de mesa ",
+      "precio": "$12.000",
+      "descripcion": "Centro de mesa personalizado ",
+      "imagen": "/img/img_2359.jpeg"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas  leoncito ",
+      "precio": "$7.000",
+      "descripcion": "Color y fragancia a elección ",
+      "imagen": "/img/5db87cfc-47f1-4d2d-808d-ada563778f2c.jpeg"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas pecera ",
+      "precio": "$5.500",
+      "descripcion": " Nuestra velas pecera ideal para todos tipo de eventos podes diseñar a tu gusto y elegir color como las fragancias.",
+      "imagen": "/img/img_2722.jpeg"
+    },
+    {
+      "visible": true,
+      "imagen": "/img/47738a81-8216-44d5-a30f-34025abd7d2f.png",
+      "nombre": "Velas Rampunzel",
+      "precio": "$10.000",
+      "descripcion": "Hermosos souvenirs temáticas Rampuzel  puede ser combinado "
+    },
+    {
+      "visible": true,
+      "nombre": "Vaso imperial ",
+      "precio": "$7.500",
+      "imagen": "/img/f5ff0cd4-d880-4253-8c2d-6e242bde7a94.jpeg",
+      "descripcion": "Souvenirs en vasos imperial elegante, delicado para cualquier acontecimiento "
+    },
+    {
+      "visible": true,
+      "nombre": "Centro de mesa",
+      "precio": "$35.000",
+      "descripcion": "Centro de mesa personalizado ",
+      "imagen": "/img/15f0427d-1ecd-4e50-9d00-2ba30aaee569.png"
+    },
+    {
+      "visible": true,
+      "nombre": "Centro de mesa  florero",
+      "precio": "$10.000",
+      "imagen": "/img/13605f70-a646-46c1-82fc-4714c7c66a1e.png"
+    },
+    {
+      "visible": true,
+      "nombre": "Velas corona ",
+      "precio": "&6.500",
+      "descripcion": "Corona personalizada en cajita transparente , color y fragancia a elección ",
+      "imagen": "/img/2b295b03-82c5-495e-874a-f3e19cbd35ee.png"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Fenix Aromatic - configuración de Netlify
+# El sitio es estático (sin compilación). El administrador usa Netlify Functions + Netlify Blobs:
+# guardar cambios NO hace commits ni deploys, así que no consume créditos de build.
+#
+# Variables de entorno necesarias (Site configuration → Environment variables):
+#   ADMIN_USER      usuario del administrador
+#   ADMIN_PASSWORD  contraseña del administrador
+#   AUTH_SECRET     texto largo y aleatorio (32+ caracteres) para firmar las sesiones
+
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# El administrador no debe aparecer en Google ni poder abrirse dentro de otra página
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "same-origin"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "no-cache"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+
+# Copias de respaldo del contenido original (se usan hasta que se publique algo desde el administrador)
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Archivos internos que no deben poder descargarse desde el sitio
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true

@@ -1,0 +1,10 @@
+{
+  "name": "fenix-aromatic",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Fenix Aromatic: sitio estático + administrador con Netlify Functions y Netlify Blobs",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
